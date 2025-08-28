@@ -1,0 +1,148 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Quicksand", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #ffe0ec, #fffbe9);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Container */
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: fadeIn 1s ease-in-out;
+}
+
+.auth-box {
+  background: #fff;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+  animation: slideUp 0.8s ease-in-out;
+}
+
+/* Title */
+.auth-box h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #d94f6d;
+  margin-bottom: 20px;
+}
+
+/* Error Box */
+.error-box {
+  background: #ffe0e0;
+  color: #d9534f;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  font-size: 14px;
+  animation: shake 0.3s;
+}
+
+/* Form */
+.auth-box form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.auth-box input,
+.auth-box select {
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.auth-box input:focus,
+.auth-box select:focus {
+  border-color: #a44b7a;
+  outline: none;
+  box-shadow: 0 0 5px rgba(164,75,122,0.3);
+}
+
+/* Button */
+.auth-box button {
+  background: #a44b7a;
+  color: #fff;
+  padding: 12px;
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.auth-box button:hover {
+  background: #6a1b9a;
+  transform: scale(1.05);
+}
+
+/* Switch Link */
+.switch-link {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #555;
+}
+
+.switch-link a {
+  color: #d94f6d;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.switch-link a:hover {
+  color: #6a1b9a;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+@keyframes slideUp {
+  from {transform: translateY(40px); opacity: 0;}
+  to {transform: translateY(0); opacity: 1;}
+}
+
+@keyframes shake {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  50% { transform: translateX(5px); }
+  75% { transform: translateX(-5px); }
+  100% { transform: translateX(0); }
+}
+
+/* Welcome Text */
+.welcome-text {
+  font-size: 28px;
+  font-weight: 700;
+  color: #a44b7a;
+  margin-bottom: 10px;
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+.brand-name {
+  font-size: 20px;
+  font-weight: 600;
+  color: #6a1b9a;
+  margin-bottom: 20px;
+  animation: slideUp 1.5s ease-in-out;
+}
+
